@@ -34,16 +34,35 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-title" content="an21p" />
 
-  <meta name="theme-color" content="#ece6d6" />
+  <meta name="theme-color" content="#f1efe8" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap"
     rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="assets/style.css" />
+  <link rel="stylesheet" href="assets/theme-cctv.css" />
 </head>
 
-<body>
+<body class="theme-microcv">
+
+  <!-- micrographics poster overlay -->
+  <div class="poster-overlay" aria-hidden="true">
+    <span class="poster-crop poster-crop--tl"></span>
+    <span class="poster-crop poster-crop--tr"></span>
+    <span class="poster-crop poster-crop--bl"></span>
+    <span class="poster-crop poster-crop--br"></span>
+    <span class="poster-reg poster-reg--tl">⌖</span>
+    <span class="poster-reg poster-reg--tr">⌖</span>
+    <span class="poster-reg poster-reg--bl">⌖</span>
+    <span class="poster-reg poster-reg--br">⌖</span>
+    <span class="poster-ruler poster-ruler--left"></span>
+    <span class="poster-ruler poster-ruler--right"></span>
+    <span class="poster-coords" data-cv-coords>SCROLL 000 / 100</span>
+  </div>
 
   <!-- scroll progress -->
   <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
@@ -131,6 +150,18 @@
     </aside>
 
     <!-- masthead -->
+    <div class="hero-plate">
+      <span class="regmark hero-plate__reg hero-plate__reg--tl" aria-hidden="true"></span>
+      <span class="regmark hero-plate__reg hero-plate__reg--tr" aria-hidden="true"></span>
+      <span class="regmark hero-plate__reg hero-plate__reg--bl" aria-hidden="true"></span>
+      <span class="regmark hero-plate__reg hero-plate__reg--br" aria-hidden="true"></span>
+      <div class="hero-plate__line hero-plate__line--top" aria-hidden="true">
+        <span>FIG. 01 — HERO / LIVE FEED</span>
+        <span>CRT MONITOR · P4 PHOSPHOR · 25 FPS</span>
+        <span class="hero-plate__live"><i></i>REC <span data-cv-timecode>---- -- -- --:--:--:--</span></span>
+      </div>
+      <span class="hero-plate__side hero-plate__side--left" aria-hidden="true">SUBJECT — ANTONIS PISHIAS — CONF 0.994 — TRK 001</span>
+      <span class="hero-plate__side hero-plate__side--right" aria-hidden="true">SHEET 01 / 08 — SCALE 1:1 — MONO — REV 2.6</span>
     <header class="masthead">
       <div class="masthead__topline">
         <span>Vol. VI</span>
@@ -189,6 +220,12 @@
       <span class="corner corner--bl">◺</span>
       <span class="corner corner--br">◿</span>
     </header>
+      <div class="hero-plate__line hero-plate__line--bottom" aria-hidden="true">
+        <span>⌖ REG. MARK — TRIM 1.5 MM</span>
+        <span>→ SCAN LOCKED / CONTINUE TO INDEX</span>
+        <span>AN21P · EU · MMXXVI</span>
+      </div>
+    </div>
 
     <!-- featured new work -->
     <section class="featured-section">
@@ -199,7 +236,8 @@
       </div>
 
       <div class="projects">
-        <article class="card card--featured card--deck" style="--i:0">
+        <article class="card card--featured card--deck" data-cv-label="TRK-07 · CHRONOTUNE · CONF 0.96" style="--i:0">
+          <span class="cv-reticle" aria-hidden="true"></span>
           <span class="card__sticker">Pick</span>
           <header class="card__head">
             <span class="card__index" data-index="07">07</span>
@@ -245,7 +283,8 @@
 
       <div class="experience">
 
-        <article class="xp" style="--i:0">
+        <article class="xp" style="--i:0" data-cv-label="TRK-11 · SQUAREPOINT · CONF 0.99">
+          <span class="cv-reticle cv-reticle--xp" aria-hidden="true"></span>
           <div class="xp__logo"><img src="assets/logos/squarepoint.png" alt="Squarepoint Capital logo" loading="lazy" /></div>
           <div class="xp__body">
             <div class="xp__line">
@@ -259,7 +298,8 @@
           </div>
         </article>
 
-        <article class="xp" style="--i:1">
+        <article class="xp" style="--i:1" data-cv-label="TRK-12 · UBS DELTA · CONF 0.98">
+          <span class="cv-reticle cv-reticle--xp" aria-hidden="true"></span>
           <div class="xp__logo"><img src="assets/logos/ubs.png" alt="UBS logo" loading="lazy" /></div>
           <div class="xp__body">
             <div class="xp__line">
@@ -273,7 +313,8 @@
           </div>
         </article>
 
-        <article class="xp" style="--i:2">
+        <article class="xp" style="--i:2" data-cv-label="TRK-13 · CODEUP · CONF 0.92">
+          <span class="cv-reticle cv-reticle--xp" aria-hidden="true"></span>
           <div class="xp__logo xp__logo--mono" aria-hidden="true"><span>C</span></div>
           <div class="xp__body">
             <div class="xp__line">
@@ -287,7 +328,8 @@
           </div>
         </article>
 
-        <article class="xp" style="--i:3">
+        <article class="xp" style="--i:3" data-cv-label="TRK-14 · WESTPAC · CONF 0.96">
+          <span class="cv-reticle cv-reticle--xp" aria-hidden="true"></span>
           <div class="xp__logo"><img src="assets/logos/westpac.png" alt="Westpac logo" loading="lazy" /></div>
           <div class="xp__body">
             <div class="xp__line">
@@ -301,7 +343,8 @@
           </div>
         </article>
 
-        <article class="xp" style="--i:4">
+        <article class="xp" style="--i:4" data-cv-label="TRK-15 · INSTINET · CONF 0.95">
+          <span class="cv-reticle cv-reticle--xp" aria-hidden="true"></span>
           <div class="xp__logo"><img src="assets/logos/instinet.png" alt="Instinet logo" loading="lazy" /></div>
           <div class="xp__body">
             <div class="xp__line">
@@ -315,7 +358,8 @@
           </div>
         </article>
 
-        <article class="xp" style="--i:5">
+        <article class="xp" style="--i:5" data-cv-label="TRK-16 · WOLTERS KLUWER · CONF 0.94">
+          <span class="cv-reticle cv-reticle--xp" aria-hidden="true"></span>
           <div class="xp__logo"><img src="assets/logos/wolterskluwer.png" alt="Wolters Kluwer logo" loading="lazy" /></div>
           <div class="xp__body">
             <div class="xp__line">
@@ -329,7 +373,8 @@
           </div>
         </article>
 
-        <article class="xp" style="--i:6">
+        <article class="xp" style="--i:6" data-cv-label="TRK-17 · MIDAS DIGITAL · CONF 0.90">
+          <span class="cv-reticle cv-reticle--xp" aria-hidden="true"></span>
           <div class="xp__logo xp__logo--mono" aria-hidden="true"><span>M</span></div>
           <div class="xp__body">
             <div class="xp__line">
@@ -343,7 +388,8 @@
           </div>
         </article>
 
-        <article class="xp" style="--i:7">
+        <article class="xp" style="--i:7" data-cv-label="TRK-18 · UNIV. OF ESSEX · CONF 0.89">
+          <span class="cv-reticle cv-reticle--xp" aria-hidden="true"></span>
           <div class="xp__logo"><img src="assets/logos/essex.png" alt="University of Essex logo" loading="lazy" /></div>
           <div class="xp__body">
             <div class="xp__line">
@@ -374,7 +420,8 @@
       <div class="projects">
 
         <!-- 01 · JMBLD -->
-        <article class="card card--01" style="--i:0">
+        <article class="card card--01" data-cv-label="TRK-01 · JMBLD · CONF 0.98" style="--i:0">
+          <span class="cv-reticle" aria-hidden="true"></span>
           <header class="card__head">
             <span class="card__index" data-index="01">01</span>
             <div class="card__tags">
@@ -398,7 +445,8 @@
         </article>
 
         <!-- 02 · Groove Grind -->
-        <article class="card card--02" style="--i:1">
+        <article class="card card--02" data-cv-label="TRK-02 · GROOVE GRIND · CONF 0.95" style="--i:1">
+          <span class="cv-reticle" aria-hidden="true"></span>
           <header class="card__head">
             <span class="card__index" data-index="02">02</span>
             <div class="card__tags">
@@ -424,7 +472,8 @@
         </article>
 
         <!-- 03 · Queens Solver -->
-        <article class="card card--03" style="--i:2">
+        <article class="card card--03" data-cv-label="TRK-03 · QUEENS SOLVER · CONF 0.91" style="--i:2">
+          <span class="cv-reticle" aria-hidden="true"></span>
           <header class="card__head">
             <span class="card__index" data-index="03">03</span>
             <div class="card__tags">
@@ -458,7 +507,8 @@
         </article>
 
         <!-- 04 · Artefekt -->
-        <article class="card card--06" style="--i:3">
+        <article class="card card--06" data-cv-label="TRK-04 · ARTEFFEKT · CONF 0.97" style="--i:3">
+          <span class="cv-reticle" aria-hidden="true"></span>
           <header class="card__head">
             <span class="card__index" data-index="04">04</span>
             <div class="card__tags">
@@ -489,7 +539,8 @@
         </article>
 
         <!-- 05 · Vol Surface -->
-        <article class="card card--04" style="--i:4">
+        <article class="card card--04" data-cv-label="TRK-05 · VOL SURFACE · CONF 0.99" style="--i:4">
+          <span class="cv-reticle" aria-hidden="true"></span>
           <div class="terminal-bar" aria-hidden="true">
             <span class="terminal-bar__dots"><i></i><i></i><i></i></span>
             <span class="terminal-bar__title">VOL-SURFACE · /session/001</span>
@@ -521,7 +572,8 @@
         </article>
 
         <!-- 06 · Cyprus Elections 2026 -->
-        <article class="card card--05" style="--i:5">
+        <article class="card card--05" data-cv-label="TRK-06 · CYPRUS ELECTIONS · CONF 0.94" style="--i:5">
+          <span class="cv-reticle" aria-hidden="true"></span>
           <header class="card__head">
             <span class="card__index" data-index="06">06</span>
             <div class="card__tags">
@@ -547,7 +599,8 @@
         </article>
 
         <!-- 07 · Chronotune -->
-        <article class="card card--07" style="--i:6">
+        <article class="card card--07" data-cv-label="TRK-07 · CHRONOTUNE · CONF 0.96" style="--i:6">
+          <span class="cv-reticle" aria-hidden="true"></span>
           <header class="card__head">
             <span class="card__index" data-index="07">07</span>
             <div class="card__tags">
@@ -573,7 +626,8 @@
         </article>
 
         <!-- 08 · Nelko PM230 -->
-        <article class="card card--08" style="--i:7">
+        <article class="card card--08" data-cv-label="TRK-08 · NELKO PM230 · CONF 0.93" style="--i:7">
+          <span class="cv-reticle" aria-hidden="true"></span>
           <header class="card__head">
             <span class="card__index" data-index="08">08</span>
             <div class="card__tags">
@@ -621,6 +675,7 @@
   </main>
 
   <script src="assets/main.js"></script>
+  <script src="assets/theme-cctv.js"></script>
 
 </body>
 
