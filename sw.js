@@ -1,10 +1,16 @@
 /* an21p — minimal service worker */
-const CACHE_NAME = 'an21p-v2';
+const CACHE_NAME = 'an21p-v3';
 const PRECACHE_URLS = [
   '/',
   '/index.html',
   '/assets/style.css',
   '/assets/main.js',
+  '/assets/theme-cctv.css',
+  '/assets/theme-cctv.js',
+  '/assets/icon.svg',
+  '/assets/icon-192.png',
+  '/assets/icon-512.png',
+  '/favicon.ico',
   '/assets/queens.png',
   '/assets/queens0.jpeg'
 ];
