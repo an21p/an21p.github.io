@@ -34,7 +34,6 @@
     <path d="M472 440v32h-32"/>
   </g>
   <rect x="444" y="52" width="16" height="16" fill="#d6fb4f"/>
-  <rect x="52" y="448" width="108" height="10" fill="#d6fb4f"/>
   <rect x="168" y="448" width="22" height="10" fill="#f1efe8" fill-opacity="0.55"/>
   <rect x="198" y="448" width="10" height="10" fill="#f1efe8" fill-opacity="0.55"/>
   <g transform="translate(-6 1)" aria-hidden="true">

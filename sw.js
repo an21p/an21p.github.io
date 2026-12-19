@@ -1,5 +1,5 @@
 /* an21p — minimal service worker */
-const CACHE_NAME = 'an21p-v3';
+const CACHE_NAME = 'an21p-v4';
 const PRECACHE_URLS = [
   '/',
   '/index.html',
