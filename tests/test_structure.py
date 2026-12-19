@@ -61,6 +61,26 @@ class TestMasthead:
         assert link["href"] == "https://github.com/an21p"
 
 
+class TestCustomDomain:
+    """pishias.com is the canonical GitHub Pages custom domain."""
+
+    def test_cname_file_points_to_pishias_com(self, project_root) -> None:
+        cname = (project_root / "CNAME").read_text(encoding="utf-8").strip()
+        assert cname == "pishias.com"
+
+    def test_canonical_link_uses_custom_domain(self, soup: BeautifulSoup) -> None:
+        canonical = soup.find("link", rel="canonical")
+        assert canonical is not None
+        assert canonical["href"] == "https://pishias.com/"
+
+    def test_social_metadata_uses_custom_domain(self, soup: BeautifulSoup) -> None:
+        assert soup.find("meta", property="og:url")["content"] == "https://pishias.com/"
+        for attr in ("property", "name"):
+            key = "og:image" if attr == "property" else "twitter:image"
+            tag = soup.find("meta", attrs={attr: key})
+            assert tag["content"] == "https://pishias.com/assets/og-image.png"
+
+
 class TestTicker:
     def test_track_is_present(self, soup: BeautifulSoup) -> None:
         assert soup.select_one(".ticker .ticker__track") is not None
